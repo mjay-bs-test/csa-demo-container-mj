@@ -1,0 +1,8 @@
+site_name: "csa-demo-container-mj-dev"
+site_description: "Development documentation for csa-demo-container-mj"
+
+nav:
+  - Introduction: index.md
+
+plugins:
+  - techdocs-core
